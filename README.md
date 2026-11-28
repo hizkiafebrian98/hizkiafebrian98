@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/github-profile-banner.png" width="100%" alt="Data Science Portfolio Banner">
+</p>
 # 👋 Hi, I'm Hizkia Febrian Gultom
 
 ### Data Science · Data Analytics · Machine Learning
@@ -9,11 +12,6 @@ I explore how data can be transformed into meaningful insights and practical bus
 ## 🚀 Featured Projects
 
 ### 01. Customer Intelligence & Revenue Optimization
-
-An end-to-end Data Science project exploring retail customer behavior, customer segmentation, repeat-purchase prediction, and retention prioritization using the UCI Online Retail II dataset.
-
-**Technology Stack**
-
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
@@ -21,6 +19,8 @@ An end-to-end Data Science project exploring retail customer behavior, customer 
 [![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)](https://plotly.com/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
+
+An end-to-end Data Science project exploring retail customer behavior, customer segmentation, repeat-purchase prediction, and retention prioritization using the UCI Online Retail II dataset.
 
 **Explore the Project**
 
@@ -48,7 +48,6 @@ Predictive modeling, machine learning workflows, and model deployment.
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hizkia-febrian/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hizkiafebrian98)
 
 ---
 
