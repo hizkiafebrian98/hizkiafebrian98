@@ -1,5 +1,10 @@
 <p align="center">
-  <img src="./github-profile-banner.png" width="100%" alt="Data Science Portfolio Banner">
+  <img
+    src="./github-profile-banner.png"
+    alt="Data Science Portfolio Banner"
+    width="100%"
+    style="border-radius: 16px;"
+  />
 </p>
 
 # 👋 Hi, I'm Hizkia Febrian Gultom
