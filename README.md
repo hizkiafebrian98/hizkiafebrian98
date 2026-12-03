@@ -49,8 +49,6 @@ An end-to-end Data Science project analyzing U.S. EV charging infrastructure gro
 [![GitHub](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hizkiafebrian98/ev-charging-experience-intelligence)
 [![Business Insights](https://img.shields.io/badge/Business_Insights-4285F4?style=for-the-badge&logo=googleslides&logoColor=white)](https://docs.google.com/presentation/d/17AvQpCm3ovIzor6lWENq4whmqmo4Kfaw/edit?usp=sharing)
 
-**Data Sources:** U.S. Department of Energy — [Alternative Fuels Data Center](https://afdc.energy.gov/data_download); Guo et al. (2025), [A City-scale and Harmonized Dataset for Global Electric Vehicle Charging Demand Analysis](https://doi.org/10.1038/s41597-025-05584-7).
-
 ---
 
 ### 03. End-to-End Predictive Analytics Platform
