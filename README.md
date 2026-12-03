@@ -1,4 +1,4 @@
-<p align="center">
+ <p align="center">
   <img
     src="./github-profile-banner.png"
     alt="Data Science Portfolio Banner"
@@ -35,11 +35,21 @@ An end-to-end Data Science project exploring retail customer behavior, customer 
 
 ---
 
-### 02. Marketing Experimentation & Growth Analytics
+### 02. EV Charging Infrastructure & Operational Intelligence
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 
-Marketing performance analysis, experimentation, and statistical evaluation.
+An end-to-end Data Science project analyzing U.S. EV charging infrastructure growth and geographic distribution, alongside charging network performance, temporal patterns, weather associations, and spatial relationships in Los Angeles, using AFDC and CHARGED datasets.
 
-<kbd>PLANNED</kbd>
+**Explore the Project**
+
+[![GitHub](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hizkiafebrian98/ev-charging-experience-intelligence)
+[![Business Insights](https://img.shields.io/badge/Business_Insights-4285F4?style=for-the-badge&logo=googleslides&logoColor=white)](https://docs.google.com/presentation/d/17AvQpCm3ovIzor6lWENq4whmqmo4Kfaw/edit?usp=sharing)
+
+**Data Sources:** U.S. Department of Energy — [Alternative Fuels Data Center](https://afdc.energy.gov/data_download); Guo et al. (2025), [A City-scale and Harmonized Dataset for Global Electric Vehicle Charging Demand Analysis](https://doi.org/10.1038/s41597-025-05584-7).
 
 ---
 
