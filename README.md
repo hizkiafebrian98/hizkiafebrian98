@@ -48,7 +48,7 @@ An end-to-end Data Science project analyzing U.S. EV charging infrastructure gro
 
 **Explore the Project**
 
-[![GitHub](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hizkiafebrian98/ev-charging-experience-intelligence)
+[![GitHub](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hizkiafebrian98/ev-charging-infrastructure-operational-intelligence)
 [![Business Insights](https://img.shields.io/badge/Business_Insights-4285F4?style=for-the-badge&logo=googleslides&logoColor=white)](https://docs.google.com/presentation/d/17AvQpCm3ovIzor6lWENq4whmqmo4Kfaw/edit?usp=sharing)
 
 ---
